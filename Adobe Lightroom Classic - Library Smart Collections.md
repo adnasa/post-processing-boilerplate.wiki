@@ -142,3 +142,19 @@ s = {
 | -1   | Rejected        |
 | 0    | None (Unmarked) |
 | 1    | Picked          |
+
+---
+
+## Ratings
+
+- `criteria: rating`
+- `operation: <operation>` (see **Enum operations**)
+- `value: (1-5)`
+
+### Enum operations
+
+| Operation |      Description       |
+| --------- | ---------------------- |
+| `==`      | Maps to `is`           |
+| `<=`      | Maps to `less than`    |
+| `>=`      | Maps to `greater than` |
