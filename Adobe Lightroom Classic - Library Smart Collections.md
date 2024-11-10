@@ -22,7 +22,7 @@
 | DNG         | DNG   |
 
 There are more File Types / File Formats supported by Adobe Lightroom Classic,
-but these are the most common one that when working within a project.
+but these are the most common one when working within a project.
 
 ### Applying File Format on `boot.config.yml`
 
@@ -66,6 +66,7 @@ s = {
 ## ![[assets/Pasted image 20241110180757.png]]
 
 ---
+
 ## Label Colors
 
 - `criteria: labelColor`
