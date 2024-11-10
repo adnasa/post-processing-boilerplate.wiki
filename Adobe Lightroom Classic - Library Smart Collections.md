@@ -13,7 +13,7 @@
 
 ### Enum values
 
-| Label Color | Value |
+| File Format | Value |
 | ----------- | ----- |
 | TIFF        | TIFF  |
 | PSD         | PSD   |
@@ -126,3 +126,19 @@ s = {
 	version = 0,
 }
 ```
+
+---
+
+## Flags and Picks
+
+- `criteria: pick`
+- `operation: ==`
+- `value: <value>` (see **Enum values**)
+
+### Enum values
+
+| Pick | Value           |
+| ---- | --------------- |
+| -1   | Rejected        |
+| 0    | None (Unmarked) |
+| 1    | Picked          |
