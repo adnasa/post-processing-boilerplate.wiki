@@ -63,7 +63,7 @@ s = {
 
 #### Screenshot
 
-## ![[Pasted image 20241110180757.png]]
+## ![[assets/Pasted image 20241110180757.png]]
 
 ---
 ## Label Colors
