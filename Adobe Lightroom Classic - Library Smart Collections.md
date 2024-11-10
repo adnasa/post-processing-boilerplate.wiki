@@ -1,4 +1,71 @@
+## File Formats (File Type)
 
+- `criteria: fileFormat`
+- `operation: <operation>` (see **Enum operations**)
+- `value: <value>` (see **Enum values**)
+
+### Enum operations
+
+| Operation | Description      |
+| --------- | ---------------- |
+| `==`      | Maps to `is`     |
+| `!=`      | Maps to `is not` |
+
+### Enum values
+
+| Label Color | Value |
+| ----------- | ----- |
+| TIFF        | TIFF  |
+| PSD         | PSD   |
+| RAW         | RAW   |
+| JPEG        | JPEG  |
+| DNG         | DNG   |
+
+There are more File Types / File Formats supported by Adobe Lightroom Classic,
+but these are the most common one that when working within a project.
+
+### Applying File Format on `boot.config.yml`
+
+#### Yaml
+
+```yaml
+name: psd
+prefix: file-format
+combineType: intersect
+config:
+  fileFormat:
+    criteria: fileFormat
+    operation: "=="
+    value: "PSD"
+```
+
+#### Output
+
+Filename: `file-format - psd.lrsmcol`
+
+```
+s = {
+	id = "C3EC51FB-08A6-4988-85DE-A6D98E93D593",
+	internalName = "fileFormat - psd",
+	title = "fileFormat - psd",
+	type = "LibrarySmartCollection",
+	value = {
+		{
+			criteria = "fileFormat",
+			operation = "==",
+			value = "PSD",
+		},
+		combine = "intersect",
+	},
+	version = 0,
+}
+```
+
+#### Screenshot
+
+## ![[Pasted image 20241110180757.png]]
+
+---
 ## Label Colors
 
 - `criteria: labelColor`
@@ -33,7 +100,7 @@ combineType: intersect
 config:
   labelColor:
     criteria: labelColor
-    operation: '=='
+    operation: "=="
     value: 1
 ```
 
